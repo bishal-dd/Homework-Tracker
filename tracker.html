@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div>📘 Homework Tracker</div>
+      <button onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="container">
+      <div class="card">
+        <div class="input-group">
+          <input type="text" id="task-title" placeholder="Homework Title" />
+          <input type="text" id="task-desc" placeholder="Description" />
+          <input type="date" id="task-date" />
+          <button onclick="addTask()">Add Homework</button>
+        </div>
+        <ul id="task-list"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Homework Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div>📘 Homework Tracker</div>
+    </nav>
+
+    <main class="login-main">
+      <div class="login-card">
+        <div class="login-header">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+            alt="User Icon"
+            class="login-logo"
+          />
+          <h2>Welcome Back</h2>
+          <p>Please sign in to continue</p>
+        </div>
+
+        <div class="login-body">
+          <input type="text" id="username" placeholder="Username" />
+          <input type="password" id="password" placeholder="Password" />
+          <button onclick="login()">Login</button>
+          <p id="login-error"></p>
+        </div>
+        <p>Username: admin</p>
+        <p>Password: admin123</p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
